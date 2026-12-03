@@ -1,0 +1,301 @@
+{
+  "brand": "NOIR 2000",
+  "tagline": "Y2K LUXURY ATELIER — Drop 001",
+  "currency": "USD",
+  "locale": "en-US",
+  "version": "2.0 — Ultimate Luxury Edition",
+  "lastUpdated": "2026-12-03",
+  "drop": {
+    "id": "DROP-001",
+    "name": "Drop 001 — Midnight Atelier",
+    "season": "FW 2026 — Y2K Luxury",
+    "note": "50 pieces per style — No restock. Made On Order. Numbered 01/50 to 50/50.",
+    "production": {
+      "days": "7-12 days after payment",
+      "mode": "Made On Order — No deadstock, no waste",
+      "qc": "3-point QC — Fabric → Stitching → Embroidery → Final check before 【entity-DHL¦canonical_name=DHL】"
+    },
+    "shipping": {
+      "carrier": "【entity-DHL¦canonical_name=DHL】 Express",
+      "usa": "3-5 days — Free over $400, otherwise $25 flat",
+      "uk": "3-6 days",
+      "canada": "4-6 days",
+      "uae": "2-4 days",
+      "egypt": "2-4 days",
+      "other": "5-8 days"
+    },
+    "returns": "14-day returns if unworn with tags. Free size exchange — one per order. No return on embroidered custom sizes.",
+    "promoCodes": {
+      "NOIR10": "10% off Drop 001",
+      "DROP001": "5% off Drop 001",
+      "NOIR2000": "$20 off"
+    }
+  },
+  "products": [
+    {
+      "id": "noir-hoodie-001",
+      "slug": "star-hoodie",
+      "name": "NOIR 2000 — Star Hoodie",
+      "shortName": "Star Hoodie",
+      "category": "Hoodie",
+      "collection": "Drop 001 — Midnight Atelier",
+      "price": 320,
+      "compareAtPrice": 380,
+      "currency": "USD",
+      "stock": "Limited — 50 pieces",
+      "badge": "BEST SELLER",
+      "rating": 5.0,
+      "reviewsCount": 0,
+      "isNew": true,
+      "isBestSeller": true,
+      "description": "Heavyweight 480 GSM brushed fleece hoodie. Oversized Y2K fit, dropped shoulders, double-layer hood, thick 18mm drawstrings, tonal embroidered NOIR 2000 star on chest, kangaroo pocket with hidden phone pocket. The piece that built NOIR 2000.",
+      "story": "Designed for midnight in New York. Heavy enough for winter, soft enough to live in. No print — embroidery only. This is the hoodie you keep for 10 years.",
+      "colors": [
+        { "name": "Black", "hex": "#0A0A0A", "image": "assets/hoodie-front.jpg", "inStock": true },
+        { "name": "Cream", "hex": "#F5EFE6", "image": "assets/hoodie-front-cream.jpg", "inStock": true }
+      ],
+      "sizes": [
+        { "label": "S", "chestCm": 132, "lengthCm": 68, "sleeveCm": 62, "waistCm": 124, "fit": "Oversized — size down for regular fit", "recommendedFor": "Height 165-175cm" },
+        { "label": "M", "chestCm": 138, "lengthCm": 70, "sleeveCm": 63, "waistCm": 130, "fit": "Oversized", "recommendedFor": "Height 175-182cm" },
+        { "label": "L", "chestCm": 144, "lengthCm": 72, "sleeveCm": 64, "waistCm": 136, "fit": "Oversized — Best for most", "recommendedFor": "Height 182-188cm" },
+        { "label": "XL", "chestCm": 150, "lengthCm": 74, "sleeveCm": 65, "waistCm": 142, "fit": "Extra oversized", "recommendedFor": "Height 188-195cm" },
+        { "label": "XXL", "chestCm": 156, "lengthCm": 76, "sleeveCm": 66, "waistCm": 148, "fit": "Extra oversized", "recommendedFor": "Height 195cm+" }
+      ],
+      "fabric": {
+        "main": "100% Cotton — 480 GSM Brushed Fleece",
+        "hoodLining": "Double-layer cotton jersey",
+        "drawstrings": "18mm thick cotton rope, metal aglets — NOIR engraved",
+        "embroidery": "Tonal NOIR 2000 star, 6cm, chest — 8,200 stitches",
+        "ribbing": "2x2 rib cuffs + hem, 8cm"
+      },
+      "details": [
+        "480 GSM — heavyweight, not thin. Holds shape after 50 washes",
+        "Double-layer hood — holds shape, no flopping",
+        "Thick 18mm drawstrings — luxury weight, metal aglets",
+        "Hidden phone pocket inside kangaroo pocket — zip, 18x12cm",
+        "Ribbed cuffs + hem — 2x2 rib, 8cm, no stretching",
+        "Drop shoulders — true Y2K silhouette",
+        "No print — embroidery only, never peels"
+      ],
+      "measurementsNote": "Measurements are flat lay, in cm. Oversized fit — if between sizes, size down for regular, size up for extra baggy.",
+      "images": {
+        "front": "assets/hoodie-front.jpg",
+        "back": "assets/hoodie-back.jpg",
+        "detail": "assets/hoodie-detail.jpg",
+        "lifestyle": "assets/hoodie-lifestyle.jpg",
+        "gallery": ["assets/hoodie-front.jpg", "assets/hoodie-back.jpg", "assets/hoodie-detail.jpg", "assets/hoodie-lifestyle.jpg"]
+      },
+      "care": "Machine wash cold, inside out. Do not tumble dry. Hang dry in shade. Do not iron embroidery.",
+      "styling": "Wear with Wide Jeans + Denim Jacket for full Drop 001 look. Or solo with Cargo Pants.",
+      "seo": {
+        "title": "NOIR 2000 Star Hoodie — Y2K Luxury 480 GSM",
+        "description": "Heavyweight 480 GSM Y2K luxury hoodie. Oversized fit, embroidered star, thick drawstrings. Drop 001 — 50 pieces only."
+      }
+    },
+    {
+      "id": "noir-jeans-001",
+      "slug": "wide-jeans",
+      "name": "NOIR 2000 — Wide Jeans",
+      "shortName": "Wide Jeans",
+      "category": "Jeans",
+      "collection": "Drop 001 — Midnight Atelier",
+      "price": 340,
+      "compareAtPrice": 400,
+      "currency": "USD",
+      "stock": "Limited — 50 pieces",
+      "badge": "Y2K ICON",
+      "rating": 5.0,
+      "reviewsCount": 0,
+      "isNew": true,
+      "isBestSeller": false,
+      "description": "Baggy Y2K wide-leg jeans in 14oz Japanese-style selvedge denim. Low-rise, wide leg, stacked hem, NOIR 2000 embroidered on back pocket, metal rivets, chain stitch hem.",
+      "story": "Cut wide like 2000, built like luxury. Selvedge denim that fades to your life — not to a factory wash.",
+      "colors": [
+        { "name": "Washed Black", "hex": "#1A1A1A", "image": "assets/jeans-front.jpg", "inStock": true },
+        { "name": "Light Gray Wash", "hex": "#D9D9D9", "image": "assets/jeans-front-gray.jpg", "inStock": true }
+      ],
+      "sizes": [
+        { "label": "28", "waistInch": 28, "waistCm": 71, "inseamInch": 32, "lengthInch": 32, "legOpeningInch": 11, "fit": "Baggy — size up for extra baggy" },
+        { "label": "30", "waistInch": 30, "waistCm": 76, "inseamInch": 32, "lengthInch": 32, "legOpeningInch": 11.5, "fit": "Baggy" },
+        { "label": "32", "waistInch": 32, "waistCm": 81, "inseamInch": 32, "lengthInch": 32, "legOpeningInch": 12, "fit": "Baggy — Best for most" },
+        { "label": "34", "waistInch": 34, "waistCm": 86, "inseamInch": 32, "lengthInch": 32, "legOpeningInch": 12.5, "fit": "Baggy" },
+        { "label": "36", "waistInch": 36, "waistCm": 91, "inseamInch": 32, "lengthInch": 32, "legOpeningInch": 13, "fit": "Baggy" }
+      ],
+      "fabric": {
+        "main": "100% Cotton — 14oz Selvedge Denim",
+        "thread": "Chain stitch hem — gold thread",
+        "hardware": "Matte black metal buttons + rivets — NOIR engraved",
+        "embroidery": "NOIR 2000 on back pocket, tonal — 5,400 stitches"
+      },
+      "details": [
+        "14oz selvedge denim — heavy, structured, fades beautifully",
+        "Baggy wide leg — true Y2K silhouette, stacked hem",
+        "Low-rise fit — sits on hips, not waist",
+        "Chain stitch hem — no fraying, authentic denim construction",
+        "Deep pockets — fits phone easily, 18cm deep",
+        "Selvedge ID — white / black selvedge on outseam",
+        "No print — embroidery only"
+      ],
+      "measurementsNote": "Waist measured flat lay x2. Baggy fit — if between sizes, size down for cleaner fit.",
+      "images": {
+        "front": "assets/jeans-front.jpg",
+        "back": "assets/jeans-back.jpg",
+        "detail": "assets/jeans-detail.jpg",
+        "lifestyle": "assets/jeans-lifestyle.jpg",
+        "gallery": ["assets/jeans-front.jpg", "assets/jeans-back.jpg", "assets/jeans-detail.jpg", "assets/jeans-lifestyle.jpg"]
+      },
+      "care": "Wash cold, inside out, rarely. Hang dry. Denim fades beautifully — wash less, wear more.",
+      "styling": "Wear with Star Hoodie + Denim Jacket. Stack hem over sneakers.",
+      "seo": {
+        "title": "NOIR 2000 Wide Jeans — Baggy Y2K 14oz Selvedge Denim",
+        "description": "Baggy Y2K wide jeans in 14oz selvedge denim. Low-rise, stacked hem, embroidered detail. Drop 001 — 50 pieces only."
+      }
+    },
+    {
+      "id": "noir-jacket-001",
+      "slug": "denim-jacket",
+      "name": "NOIR 2000 — Denim Jacket",
+      "shortName": "Denim Jacket",
+      "category": "Jacket",
+      "collection": "Drop 001 — Midnight Atelier",
+      "price": 420,
+      "compareAtPrice": 480,
+      "currency": "USD",
+      "stock": "Limited — 50 pieces",
+      "badge": "LUXURY PIECE",
+      "rating": 5.0,
+      "reviewsCount": 0,
+      "isNew": true,
+      "isBestSeller": false,
+      "description": "Boxy Y2K denim jacket in 13oz denim with satin lining. Boxy fit, dropped shoulders, oversized chest pockets, matte black buttons, NOIR 2000 embroidered on back yoke.",
+      "story": "The outer layer of Drop 001. Boxy enough to layer over a hoodie, sharp enough to wear alone. Satin lining so it slides, not sticks.",
+      "colors": [
+        { "name": "Black Denim", "hex": "#0A0A0A", "image": "assets/jacket-front.jpg", "inStock": true },
+        { "name": "Light Gray Denim", "hex": "#D9D9D9", "image": "assets/jacket-front-gray.jpg", "inStock": true }
+      ],
+      "sizes": [
+        { "label": "S", "chestCm": 128, "lengthCm": 62, "sleeveCm": 62, "fit": "Boxy" },
+        { "label": "M", "chestCm": 134, "lengthCm": 64, "sleeveCm": 63, "fit": "Boxy" },
+        { "label": "L", "chestCm": 140, "lengthCm": 66, "sleeveCm": 64, "fit": "Boxy — Best for most" },
+        { "label": "XL", "chestCm": 146, "lengthCm": 68, "sleeveCm": 65, "fit": "Boxy oversized" },
+        { "label": "XXL", "chestCm": 152, "lengthCm": 70, "sleeveCm": 66, "fit": "Boxy oversized" }
+      ],
+      "fabric": {
+        "main": "100% Cotton — 13oz Denim",
+        "lining": "Black satin lining — body + sleeves, 100% polyester satin",
+        "buttons": "Matte black metal — NOIR engraved, 6 front + 4 pocket",
+        "embroidery": "NOIR 2000 on back yoke, tonal — 6,100 stitches"
+      },
+      "details": [
+        "13oz denim — structured, not stiff, breaks in beautifully",
+        "Satin lining — slides over hoodie, no sticking",
+        "Boxy fit — layer over hoodie easily, no tight shoulders",
+        "Oversized chest pockets — real pockets, 16x14cm",
+        "Engraved buttons — NOIR detail on every button",
+        "Dropped shoulders — Y2K boxy silhouette",
+        "No print — embroidery only"
+      ],
+      "measurementsNote": "Boxy fit — take your normal hoodie size for layering. If you wear jacket alone, size down.",
+      "images": {
+        "front": "assets/jacket-front.jpg",
+        "back": "assets/jacket-back.jpg",
+        "detail": "assets/jacket-detail.jpg",
+        "lifestyle": "assets/jacket-lifestyle.jpg",
+        "gallery": ["assets/jacket-front.jpg", "assets/jacket-back.jpg", "assets/jacket-detail.jpg", "assets/jacket-lifestyle.jpg"]
+      },
+      "care": "Dry clean recommended. Or wash cold, hang dry, no tumble.",
+      "styling": "Layer over Star Hoodie + Wide Jeans for full Drop 001 uniform.",
+      "seo": {
+        "title": "NOIR 2000 Denim Jacket — Boxy Y2K Luxury",
+        "description": "Boxy Y2K denim jacket with satin lining. 13oz denim, embroidered detail. Drop 001 — 50 pieces only."
+      }
+    },
+    {
+      "id": "noir-cargo-001",
+      "slug": "cargo-pants",
+      "name": "NOIR 2000 — Cargo Pants",
+      "shortName": "Cargo Pants",
+      "category": "Cargo",
+      "collection": "Drop 001 — Midnight Atelier",
+      "price": 360,
+      "compareAtPrice": 420,
+      "currency": "USD",
+      "stock": "Limited — 50 pieces",
+      "badge": "UTILITY LUXURY",
+      "rating": 5.0,
+      "reviewsCount": 0,
+      "isNew": true,
+      "isBestSeller": false,
+      "description": "Baggy Y2K cargo pants in heavy cotton ripstop. 8 pockets, adjustable bungee hem, wide leg, NOIR 2000 embroidered on cargo pocket, metal buckles.",
+      "story": "Utility, but luxury. 8 real pockets, ripstop that lasts, bungee hem so you choose baggy or cinched.",
+      "colors": [
+        { "name": "Black", "hex": "#0A0A0A", "image": "assets/cargo-front.jpg", "inStock": true },
+        { "name": "Cream", "hex": "#F5EFE6", "image": "assets/cargo-front-cream.jpg", "inStock": true }
+      ],
+      "sizes": [
+        { "label": "28", "waistInch": 28, "waistCm": 71, "inseamInch": 32, "lengthInch": 32, "fit": "Baggy" },
+        { "label": "30", "waistInch": 30, "waistCm": 76, "inseamInch": 32, "lengthInch": 32, "fit": "Baggy" },
+        { "label": "32", "waistInch": 32, "waistCm": 81, "inseamInch": 32, "lengthInch": 32, "fit": "Baggy — Best for most" },
+        { "label": "34", "waistInch": 34, "waistCm": 86, "inseamInch": 32, "lengthInch": 32, "fit": "Baggy" },
+        { "label": "36", "waistInch": 36, "waistCm": 91, "inseamInch": 32, "lengthInch": 32, "fit": "Baggy" }
+      ],
+      "fabric": {
+        "main": "100% Cotton Ripstop — 320 GSM",
+        "pockets": "8 pockets — 2 cargo + 2 side + 2 back + 2 hidden zip",
+        "hem": "Adjustable bungee + stopper — wear baggy or cinched",
+        "hardware": "Matte black metal buckles + zippers — NOIR engraved"
+      },
+      "details": [
+        "320 GSM ripstop — durable, not shiny, holds shape",
+        "8 pockets — real utility, not fake flaps",
+        "Bungee hem — wear baggy or cinched in 2 seconds",
+        "Wide leg — true Y2K silhouette",
+        "Hidden zip pocket — for phone / wallet, 16x12cm",
+        "Drawstring waist + button — no belt needed",
+        "No print — embroidery only"
+      ],
+      "measurementsNote": "Baggy fit with drawstring waist — adjustable +- 2cm. If between sizes, size down.",
+      "images": {
+        "front": "assets/cargo-front.jpg",
+        "back": "assets/cargo-back.jpg",
+        "detail": "assets/cargo-detail.jpg",
+        "lifestyle": "assets/cargo-lifestyle.jpg",
+        "gallery": ["assets/cargo-front.jpg", "assets/cargo-back.jpg", "assets/cargo-detail.jpg", "assets/cargo-lifestyle.jpg"]
+      },
+      "care": "Machine wash cold. Hang dry. Do not bleach. Iron low if needed.",
+      "styling": "Wear with Star Hoodie solo, or full set with Denim Jacket.",
+      "seo": {
+        "title": "NOIR 2000 Cargo Pants — Baggy Y2K Utility Luxury",
+        "description": "Baggy Y2K cargo pants in heavy ripstop. 8 pockets, bungee hem, embroidered detail. Drop 001 — 50 pieces only."
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "id": "bundle-full-drop",
+      "name": "Full Drop 001 — All 4 Pieces",
+      "description": "Star Hoodie + Wide Jeans + Denim Jacket + Cargo Pants — full Y2K uniform, save $100",
+      "price": 1340,
+      "compareAtPrice": 1440,
+      "saving": 100,
+      "includes": ["noir-hoodie-001", "noir-jeans-001", "noir-jacket-001", "noir-cargo-001"]
+    },
+    {
+      "id": "bundle-hoodie-jeans",
+      "name": "Hoodie + Jeans — Essential Set",
+      "description": "Star Hoodie + Wide Jeans — the core Y2K look",
+      "price": 620,
+      "compareAtPrice": 660,
+      "saving": 40,
+      "includes": ["noir-hoodie-001", "noir-jeans-001"]
+    }
+  ],
+  "packaging": {
+    "box": "Matte black rigid box — NOIR 2000 embossed, 38x30x12cm",
+    "bag": "Cream dust bag — drawstring, embroidered logo",
+    "extras": ["Thank you card — handwritten style", "NOIR 2000 sticker — matte black", "Size exchange card", "Numbered card — 01/50 to 50/50"]
+  },
+  "footer": {
+    "note": "NOIR 2000 — Y2K Luxury Atelier — Drop 001 — Made On Order — No Restock"
+  }
+}
