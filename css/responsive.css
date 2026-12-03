@@ -1,0 +1,248 @@
+/* ============================================================
+   NOIR 2000 — Y2K LUXURY ATELIER
+   File 3: css/responsive.css — ULTIMATE LUXURY EDITION
+   Matches: index.html + css/style.css — Ultimate Luxury Edition
+   Philosophy: Same luxury on every screen — no broken layout,
+   no cramped text, no tiny buttons. Mobile feels like atelier.
+   Breakpoints: 1280 / 1100 / 1024 / 900 / 768 / 640 / 480 / 360
+   + Landscape + Reduced Motion + Print + High-DPI
+   ============================================================ */
+
+/* ---------- FLUID TYPE — Luxury Scales Smoothly ---------- */
+:root{
+  --fluid-h1: clamp(44px, 8.5vw, 102px);
+  --fluid-h2: clamp(28px, 4.5vw, 48px);
+  --fluid-manifesto: clamp(28px, 5vw, 54px);
+}
+
+/* ---------- 1280px — Desktop Large ---------- */
+@media (max-width: 1280px){
+  .container{max-width:1120px}
+  .hero h1{font-size:92px}
+  .hero::before{font-size:160px}
+  .product{gap:32px}
+  .footer-inner{gap:24px}
+}
+
+/* ---------- 1100px — Large Tablet / Small Laptop ---------- */
+@media (max-width: 1100px){
+  .container{padding:0 20px}
+  .hero h1{font-size:84px}
+  .hero::before{font-size:140px}
+  .manifesto h2{font-size:46px}
+  .section-head h2{font-size:42px}
+  .product{grid-template-columns:1fr 1fr;gap:28px}
+  .trust-bar{grid-template-columns:repeat(5,1fr)}
+  .steps-4{grid-template-columns:repeat(2,1fr)}
+  .atelier-grid,.styling-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1.4fr 1fr 1fr}
+  .gallery-main{border-radius:14px}
+}
+
+/* ---------- 1024px — Tablet Landscape ---------- */
+@media (max-width: 1024px){
+  .nav{gap:18px}
+  .nav a{font-size:11.5px;letter-spacing:.06em}
+  .header-link{display:none}
+  .hero{padding:68px 0 60px}
+  .hero h1{font-size:76px}
+  .hero-line{font-size:26px}
+  .hero::before{font-size:120px}
+  .hero-meta span{padding:8px 12px}
+  .product-info{padding:24px 24px 24px 0}
+  .product-info h3{font-size:30px}
+  .qc-list{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr;gap:16px}
+  .product:hover{transform:none}
+  .atelier-grid div:hover,.styling-grid div:hover{transform:none}
+}
+
+/* ---------- 900px — Tablet Portrait — Mobile Menu On ---------- */
+@media (max-width: 900px){
+  .header{position:sticky}
+  .header-inner{height:68px}
+  .logo span{font-size:20px}
+  .logo em{display:none}
+  .nav{
+    display:none;
+    position:fixed;top:68px;left:0;right:0;z-index:99;
+    background:var(--cream);border-bottom:1px solid var(--black);
+    flex-direction:column;gap:0;padding:10px 20px 18px;
+  }
+  .nav.open{display:flex}
+  .nav a{display:block;padding:13px 0;border-bottom:1px solid #eee;font-size:14px}
+  .nav a:last-child{border-bottom:none}
+  .mobile-menu{display:flex;align-items:center;justify-content:center}
+  .hero h1{font-size:68px}
+  .hero-meta{gap:8px}
+  .trust-bar{grid-template-columns:repeat(3,1fr)}
+  .product{grid-template-columns:1fr;gap:0}
+  .gallery{padding:16px}
+  .product-info{padding:22px}
+  .gallery-main{aspect-ratio:1/1}
+  .steps-4{grid-template-columns:1fr 1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .newsletter form{flex-direction:column}
+  .newsletter input{width:100%}
+  .newsletter .btn-black{width:100%}
+  .manifesto{padding:58px 0 16px}
+}
+
+/* ---------- 768px — Mobile Large ---------- */
+@media (max-width: 768px){
+  .topbar{padding:10px 12px}
+  .topbar p{font-size:10px;letter-spacing:.1em;line-height:1.65;padding:0 8px}
+  .header-inner{height:64px;gap:12px}
+  .cart-btn{padding:10px 14px;font-size:12.5px}
+  .hero{padding:56px 0 48px}
+  .hero h1{font-size:58px;line-height:.95}
+  .hero-line{font-size:22px}
+  .hero-sub{font-size:15.5px;line-height:1.65}
+  .hero-actions{flex-direction:column}
+  .hero-actions .btn{width:100%}
+  .hero-meta span{font-size:12px;padding:7px 11px}
+  .hero-star{font-size:48px;right:4%}
+  .hero-star-2{font-size:30px}
+  .hero::before{font-size:90px;bottom:-18px}
+  .manifesto{padding:52px 0 14px}
+  .manifesto h2{font-size:34px;line-height:1.15}
+  .manifesto p{font-size:15.5px}
+  .section-head{margin:44px auto 28px;padding:0 4px}
+  .section-head h2{font-size:32px}
+  .section-desc{font-size:15px}
+  .set-note{font-size:13px;padding:12px 14px;line-height:1.6}
+  .trust-bar{grid-template-columns:repeat(2,1fr);margin:28px auto;border-radius:12px}
+  .trust-bar div{padding:14px 10px}
+  .trust-bar div:last-child{grid-column:span 2}
+  .product{border-radius:16px;margin-bottom:28px}
+  .product-info h3{font-size:27px}
+  .price{font-size:28px}
+  .spec-table,.size-table{font-size:13px}
+  .spec-table td,.size-table td,.size-table th{padding:8px 9px}
+  .spec-table td:first-child{width:34%}
+  .steps li{padding:14px;font-size:14.5px}
+  .steps-4{grid-template-columns:1fr}
+  .qc-list{grid-template-columns:1fr 1fr;gap:8px}
+  .qc-list li{padding:10px;font-size:13px}
+  .atelier-grid,.styling-grid{grid-template-columns:1fr}
+  .two-col>div{padding:18px}
+  .footer-inner{grid-template-columns:1fr;gap:22px}
+  .footer{padding:36px 0 18px}
+  .newsletter{padding:34px 18px;border-radius:16px;margin:36px auto}
+  .newsletter h2{font-size:28px}
+  .newsletter::before,.newsletter::after{display:none}
+  .cart-drawer{width:100%;max-width:100vw}
+  .checkout-box{padding:20px;border-radius:14px}
+  .form-row{grid-template-columns:1fr}
+  .btn{padding:14px 22px;font-size:13.5px}
+  .btn + .btn{margin-left:0;margin-top:10px}
+  .gallery-caption{font-size:11.5px}
+}
+
+/* ---------- 640px — Mobile Medium ---------- */
+@media (max-width: 640px){
+  .container{padding:0 16px}
+  .hero h1{font-size:52px}
+  .hero-eyebrow{font-size:11px}
+  .thumbs{gap:8px}
+  .thumb{padding:5px}
+  .thumb span{font-size:10px}
+  .gallery-badge{font-size:10px;padding:7px 10px;top:14px;left:14px}
+  .gallery{padding:12px}
+  .product-info{padding:18px}
+  .highlights span{font-size:11px;padding:5px 9px}
+  .size-table{display:block;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+  .size-table::-webkit-scrollbar{height:6px}
+  .spec-table{font-size:13px}
+  .spec-table td{padding:9px 8px}
+  details{padding:14px}
+  details summary{font-size:15px}
+  .footer-brand b{font-size:20px}
+}
+
+/* ---------- 480px — Mobile Small ---------- */
+@media (max-width: 480px){
+  .topbar{padding:8px 10px}
+  .topbar p{font-size:9.5px}
+  .header-inner{height:60px}
+  .logo img{width:30px;height:30px}
+  .logo span{font-size:18px}
+  .mobile-menu{width:38px;height:38px;font-size:16px}
+  .cart-btn{padding:9px 12px;font-size:12px}
+  .hero{padding:44px 0 38px}
+  .hero h1{font-size:44px;letter-spacing:-.02em}
+  .hero-eyebrow{font-size:10.5px;letter-spacing:.22em}
+  .hero-line{font-size:20px}
+  .hero-sub{font-size:14.5px;line-height:1.6}
+  .hero-note{font-size:12px}
+  .marquee-track span{font-size:11.5px}
+  .manifesto h2{font-size:28px}
+  .manifesto p{font-size:14.5px}
+  .section-head h2{font-size:27px}
+  .trust-bar{grid-template-columns:1fr 1fr}
+  .trust-bar b{font-size:13px}
+  .trust-bar span{font-size:11px}
+  .product-info h3{font-size:24px}
+  .price{font-size:26px}
+  .price-note{display:block;margin:4px 0 0}
+  .product-desc{font-size:14.5px}
+  .qc-list{grid-template-columns:1fr}
+  .field select{font-size:14px;padding:12px}
+  .field{font-size:12px}
+  .cart-head{padding:16px}
+  .cart-foot{padding:14px}
+  .checkout{padding:10px}
+  .checkout-box{padding:16px}
+  .copyright{font-size:11px;padding:0 12px;line-height:1.6}
+  .hero-star{display:none}
+}
+
+/* ---------- 360px — Very Small Phones ---------- */
+@media (max-width: 360px){
+  .hero h1{font-size:38px}
+  .hero-actions .btn{padding:13px 16px;font-size:13px}
+  .logo span{font-size:16px}
+  .product-info{padding:14px}
+  .thumbs{grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .topbar p{font-size:9px}
+  .section-head h2{font-size:24px}
+}
+
+/* ---------- LANDSCAPE — Short Height Phones ---------- */
+@media (max-height: 500px) and (orientation: landscape){
+  .hero{padding:36px 0 32px}
+  .hero h1{font-size:48px}
+  .hero-sub{font-size:14px}
+  .cart-drawer{width:430px}
+  .topbar{display:none}
+}
+
+/* ---------- HIGH-DPI — Crisp Luxury ---------- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi){
+  .gallery-main,.thumb img{image-rendering:-webkit-optimize-contrast}
+  .logo img{border-width:1px}
+}
+
+/* ---------- DARK / LIGHT PREFERENCE — Keep Luxury ---------- */
+@media (prefers-color-scheme: dark){
+  /* NOIR 2000 stays cream + black by design — no auto-dark inversion */
+  body{background:#F5EFE6;color:#0A0A0A}
+}
+
+/* ---------- REDUCED MOTION — Luxury = Calm ---------- */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+  .marquee-track{animation:none}
+  .hero-star{animation:none}
+}
+
+/* ---------- PRINT — Clean, No Waste ---------- */
+@media print{
+  .topbar,.header,.marquee,.cart-drawer,.cart-overlay,.checkout,.newsletter form,.hero-actions,.mobile-menu{display:none !important}
+  body{background:#fff}
+  .product{box-shadow:none;break-inside:avoid;border:1px solid #000}
+  .hero{background:#fff;color:#000}
+  .hero-sub,.hero-note{color:#000}
+  a{color:#000}
+}
